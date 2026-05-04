@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <filter id="textGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="scanlines" x="0" y="0" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="3" height="3" fill="#000"/>
+      <rect width="3" height="1" fill="#00ff41" opacity="0.05"/>
+    </pattern>
+    <pattern id="grid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00FF41" stroke-width="0.3" opacity="0.08"/>
+    </pattern>
+    <linearGradient id="vignette" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="leftFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="360" fill="#000000"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+
+  <g font-family="'Courier New', monospace" font-size="11" fill="#00FF41" opacity="0.18">
+    <text x="40" y="40">10110100 11001010 01101001 11100101 01110000 01101000</text>
+    <text x="40" y="58">PROTOCOL://VALIDATE &gt; FETCH &gt; ENRICH &gt; SCORE</text>
+    <text x="800" y="40">SCAN ENGINE v3.0 // OPERATIONAL</text>
+    <text x="820" y="58">VirusTotal · GSB · Geoapify · IPify</text>
+    <text x="40" y="318">DNS A 142.250.x.x · ASN 15169 · TTL 300</text>
+    <text x="40" y="336">[VT][GSB][WHOIS][GEO] PARALLEL ENRICH</text>
+    <text x="780" y="318">SSRF_GUARD: ACTIVE · CACHE: VERCEL_EDGE</text>
+    <text x="780" y="336">RISK_SCORE = Σ(weighted_signals)</text>
+  </g>
+
+  <rect width="1280" height="360" fill="url(#scanlines)"/>
+
+  <line x1="60" y1="100" x2="1220" y2="100" stroke="#00FF41" stroke-width="1" opacity="0.5"/>
+  <text x="60" y="92" font-family="'Courier New', monospace" font-size="12" fill="#00FF41" opacity="0.85" filter="url(#softGlow)">● SYSTEM OPERATIONAL</text>
+  <text x="1220" y="92" font-family="'Courier New', monospace" font-size="12" fill="#00FF41" opacity="0.85" text-anchor="end" filter="url(#softGlow)">v3.0 // PROD</text>
+
+  <text x="320" y="210" font-family="'Courier New', monospace" font-size="92" font-weight="bold" fill="#00FF41" text-anchor="middle" opacity="0.55" filter="url(#softGlow)">[</text>
+  <text x="640" y="210" font-family="'Courier New', monospace" font-size="92" font-weight="bold" fill="#00FF41" text-anchor="middle" filter="url(#textGlow)" letter-spacing="6">PHISHNET</text>
+  <text x="960" y="210" font-family="'Courier New', monospace" font-size="92" font-weight="bold" fill="#00FF41" text-anchor="middle" opacity="0.55" filter="url(#softGlow)">]</text>
+
+  <text x="640" y="248" font-family="'Courier New', monospace" font-size="18" fill="#00FF41" text-anchor="middle" opacity="0.9" letter-spacing="3" filter="url(#softGlow)">// REAL-TIME URL THREAT INTELLIGENCE</text>
+
+  <line x1="60" y1="275" x2="1220" y2="275" stroke="#00FF41" stroke-width="1" opacity="0.5"/>
+
+  <g font-family="'Courier New', monospace" font-size="13" fill="#00FF41" filter="url(#softGlow)">
+    <text x="180" y="298" text-anchor="middle" opacity="0.9">▸ MULTI-SOURCE</text>
+    <text x="180" y="316" text-anchor="middle" opacity="0.55">VERDICT</text>
+
+    <text x="410" y="298" text-anchor="middle" opacity="0.9">▸ ZERO-LEAK</text>
+    <text x="410" y="316" text-anchor="middle" opacity="0.55">API KEYS</text>
+
+    <text x="640" y="298" text-anchor="middle" opacity="0.9">▸ EDGE-CACHED</text>
+    <text x="640" y="316" text-anchor="middle" opacity="0.55">SUB-SECOND</text>
+
+    <text x="870" y="298" text-anchor="middle" opacity="0.9">▸ SSRF-SAFE</text>
+    <text x="870" y="316" text-anchor="middle" opacity="0.55">VALIDATION</text>
+
+    <text x="1100" y="298" text-anchor="middle" opacity="0.9">▸ 70+ AV</text>
+    <text x="1100" y="316" text-anchor="middle" opacity="0.55">ENGINES</text>
+  </g>
+
+  <rect width="1280" height="360" fill="url(#vignette)" pointer-events="none"/>
+</svg>
